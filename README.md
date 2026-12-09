@@ -179,11 +179,11 @@ A property rental platform concept designed to simplify property discovery and c
 
 ---
 
-## 🌐 Weblio — My Entrepreneurial Journey
+## 🌐 Weblio
 
 <div align="center">
 
-### ✨ Designing Digital Experiences, Building Online Identities
+###  Designing Digital Experiences, Building Online Identities
 
 **Weblio | Website Development & Digital Solutions**
 
@@ -219,7 +219,6 @@ To make beautiful, functional, and professional websites more accessible to busi
 | 📊 Data Analytics | Python, SQL, Statistics & Visualization |
 | 🌐 Development | React, Backend Development & Full Stack Projects |
 | ⚡ Automation | AI Agents & Workflow Automation |
-| 🎓 Academics | GATE 2027 Preparation |
 | 🚀 Career | Projects, Portfolio Building & Internships |
 
 ---
@@ -259,19 +258,6 @@ To make beautiful, functional, and professional websites more accessible to busi
 <img src="https://raw.githubusercontent.com/simraann27/simraann27/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution snake"/>
 
 </div>
-
----
-
-## 🌸 Beyond the Screen
-
-- 🎨 Exploring creative design and aesthetic inspiration.
-- 💡 Brainstorming startup ideas and digital products.
-- 📚 Learning something new and expanding my skills.
-- 🎤 Participating in college activities and events.
-- 🌷 Exploring branding, creativity, and entrepreneurship.
-- ✨ Working toward becoming a better version of myself.
-
----
 
 ## 💼 Open to Opportunities
 
