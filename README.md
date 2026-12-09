@@ -3,7 +3,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=venom&height=190&text=SIMRAN%20TUPE&fontSize=58&fontColor=EAD7FF&animation=twinkling&stroke=BC9AE8&strokeWidth=2&color=0:17132B,50:30214B,100:17132B" width="100%" alt="Animated purple profile banner"/>
 
-# ✨ Hey, I'm Simran Tupe!
+# Hello, I'm Simran Tupe!
 
 ### AI & Data Science Student | Developer | Creative Thinker
 
